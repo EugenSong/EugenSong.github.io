@@ -44,18 +44,18 @@
 }
 
 [data-theme="light"] {
-  --bg: #fafbfd;
-  --bg-raised: #ffffff;
-  --bg-inset: #eef1f6;
-  --border: #dfe4ec;
-  --border-strong: #c3ccda;
-  --text: #171c26;
-  --text-2: #4b5568;
-  --text-3: #7a8398;
-  --accent: #0d9488;
-  --accent-dim: rgba(13, 148, 136, 0.1);
+  --bg: #edf0f5;
+  --bg-raised: #f8fafc;
+  --bg-inset: #e2e7ef;
+  --border: #d2d9e3;
+  --border-strong: #b4bfcf;
+  --text: #141926;
+  --text-2: #3f4a5e;
+  --text-3: #5b6780;
+  --accent: #0f766e;
+  --accent-dim: rgba(15, 118, 110, 0.12);
   --accent-2: #0369a1;
-  --shadow: 0 1px 2px rgba(20, 30, 50, 0.06), 0 8px 24px rgba(20, 30, 50, 0.06);
+  --shadow: 0 1px 2px rgba(20, 30, 50, 0.06), 0 8px 24px rgba(20, 30, 50, 0.08);
 }
 
 /* ---------- reset ---------- */
@@ -353,6 +353,16 @@ section h2 {
   background-size: 24px 24px;
   -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent);
   mask-image: linear-gradient(to bottom, black 60%, transparent);
+}
+
+.hero-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-strong);
+  box-shadow: 0 0 0 5px var(--accent-dim);
+  margin-bottom: var(--space-5);
 }
 
 .hero h1 {
